@@ -1,0 +1,25 @@
+SPIDEY - TERMS AND PRIVACY, IN PLAIN WORDS
+
+WHAT STAYS ON YOUR COMPUTER
+Your account, settings, people, follow-ups, notes, focus history, and the things Spidey makes (in your Documents folder).
+You can edit or delete them inside Spidey, or delete the Spidey data folder.
+
+WHAT LEAVES YOUR COMPUTER
+- Your requests, and any pictures, files or screen captures you ask Spidey to look at, are sent to Google's Gemini service using YOUR OWN API key.
+  Google's terms and prices apply to your key. Spidey's makers do not receive your data.
+- The weather uses Open-Meteo and sends only your city name.
+- Cartoon voices use Microsoft's online speech service (edge-tts): the spoken lines are sent to it.
+- Price checks open shopping sites in your browser.
+
+WHAT SPIDEY WILL NOT DO WITHOUT ASKING
+Send a message, make a call, move files, or spend your Google credits on video. Email replies are always drafts for you to send.
+
+FOCUS WATCHING
+If you turn it on, Spidey reads only the title of the window you are in, on your computer. Nothing is recorded or uploaded.
+
+PLEASE REMEMBER
+- Spidey is an AI. It can be wrong. Check important facts, sums and anything about health, law or money.
+- It is not an emergency service. Call your local emergency number in an emergency.
+- Do not use it to make videos or pictures of real people without their permission, or to mislead or harm anyone.
+- Do not share your API key or your phone-app link.
+- The software is provided as it is, with no promise that it works for every purpose. You are responsible for how you use it and for the cost of your own API key.

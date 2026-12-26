@@ -1,0 +1,10 @@
+HOW TO GIVE SPIDEY TO SOMEONE ELSE
+1. Put spidey.py and BUILD_SPIDEY.bat in one folder. Quit any running Spidey.
+2. Double-click BUILD_SPIDEY.bat. When it says DONE, the app is dist\Spidey.exe.
+3. Send ONLY Spidey.exe, together with README_FIRST.txt and TERMS_AND_PRIVACY.txt.
+   They need nothing installed. They make their own account and use their own free Gemini key.
+   Windows 11 works as is. Windows 10 may need Microsoft WebView2 (free).
+   Windows may warn about an unknown app: More info > Run anyway.
+IF YOU SEND ONLY spidey.py: the other computer needs Python 3.10 to 3.12. First start downloads what it needs (internet, once).
+Before selling or sharing widely: read TERMS_AND_PRIVACY.txt, check Google's API terms for your use, and consider code signing
+so Windows does not show the unknown-app warning.

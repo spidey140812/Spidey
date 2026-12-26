@@ -1,0 +1,71 @@
+WHAT IS NEW IN v13   (all in easy words)
+========================================
+
+1. DAILY BRIEFING AND HEADS-UP
+   Say "brief me" or open Dock > Daily briefing. You get the weather for your city (free service, only the city name is used),
+   today's calendar, tasks, follow-ups, birthdays and new email. Turn on the automatic one in Daily and manners
+   (default 08:00; an evening one is optional). Spidey never speaks it during quiet hours or focus mode.
+   Without a Gemini key it still gives a plain briefing.
+
+2. MEMORY OF THE PEOPLE IN YOUR LIFE
+   Say "[name] is my friend, her birthday is 14 March, she loves chocolate". Spidey remembers.
+   It tells you 3 days before, 1 day before and on the day, and offers to draft a message (a draft only; it never sends).
+   See, edit or delete everyone in Dock > People. Everything stays on your computer.
+
+3. FOLLOW-THROUGH
+   "Remind me to call [name] at 6" or "Tell me if [name] replies".
+   A reminder is raised when due, and twice more (45 minutes apart) until you say it's done or snooze it.
+   "Tell me if [name] replies" needs email connected (Dock > Connections). See all of them in Dock > Follow-ups.
+
+4. KNOWING WHAT YOU'RE DOING
+   Focus mode (Dock > Focus mode, or "focus for 30 minutes on maths"): a timer chip appears, messages are held and handed
+   to you in one short summary at the end, and a break is suggested after a long stretch.
+   Optional: it can notice YouTube, games or social media and nudge you. It reads ONLY the window title, on your computer. Off by default.
+
+5. MANNERS
+   Short answers by default. Quiet hours (default 22:30 to 07:00): no spoken interruptions. If you sound stressed,
+   Spidey becomes calm and gives one small next step. Urgent things (a reminder you set) still get through.
+
+6. VIDEO STUDIO  (please read the honest limits)
+   a) CARTOON (free, any key): characters walk, move, talk with real voices, in a setting you describe. Preview it,
+      then "Save as video" makes an .mp4 with the voices. It is a cartoon, not a film. Needs internet for the voices.
+   b) REALISTIC: uses Google's Gemini Omni video model.
+      - Needs a PAID Google AI plan with billing on. A free key will be refused, and Spidey will say so and offer the cartoon.
+      - Google makes about 8 to 10 seconds per clip. Spidey plans scenes, extends clips (about 3 times), then continues from the last
+        picture of the previous clip and joins everything, so you can get up to 64 seconds.
+      - It costs money per second of video. Spidey asks you first.
+      - The result may not match your words exactly. Older "Veo" models are no longer offered in the Gemini API.
+      - Realistic video was tested here against a simulated Google server, NOT against the real service (no paid key was available).
+        If Google changes its service, this part may need a small update.
+
+7. PICTURES THAT MATCH WHAT YOU ASKED
+   Spidey rewrites your request into a precise prompt, makes the picture, checks it against a list of what must be visible,
+   and tries again (up to 3 times) if something is missing. If it is still not perfect, it tells you what may be off.
+
+8. FLOATING ORB (fixed)
+   Minimise (or close) Spidey: a small orb appears in a screen corner, always on top. Click it to open. Drag it to move; it snaps to
+   the nearest corner. If Windows hides the main orb, a plain backup orb appears instead.
+
+9. YOUR OWN WAKE KEY
+   Dock > Daily and manners > Wake key. Click the box, press your keys (like Ctrl+Alt+J), press "Use this key". It works at once.
+
+10. NEW 7-SECOND CINEMATIC INTRO  (click or press Esc to skip after the first second)
+
+11. TOUR THAT ALWAYS WORKS
+   Next, Back, Pause and the arrow keys respond instantly, even while Spidey is talking. (The old tour waited for speech to end.)
+
+12. READY FOR EVERYONE
+   First-run setup with a key test, an "About and setup check" that shows what is missing and how to fix it,
+   plain-words privacy terms, and no personal names anywhere. Examples use [name].
+
+NOT DONE YET (as you asked: later)
+   The phone app as a proper installed app. The current phone page still works for typing commands on the same Wi-Fi.
+
+HONEST TEST REPORT
+   Tested here (Linux): all new logic with 100+ automatic checks (birthdays, follow-ups, quiet hours, focus, hotkey parsing, corners,
+   briefing, cartoon script cleaning, voices, mp4 export, the realistic-video flow against a simulated server including errors,
+   image checking), the screens in a real browser engine with no errors, the intro (7.7 s), the tour (rapid clicks, blocked speech, arrow keys),
+   and cartoon recording to a video file.
+   NOT tested here (needs your Windows PC): the corner orb and drag/click, the minimise watcher, the global wake key,
+   window-title focus watching, real Gemini and Google video calls, Windows voices, clap wake with a real microphone.
+   If one of those misbehaves, send me the file spidey.log (in the Spidey folder) and a screenshot.
